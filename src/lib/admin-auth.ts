@@ -7,12 +7,12 @@ export type AdminCreds = { email: string; password: string };
 
 // Seed default admin (change from Admin → Settings)
 export function getCreds(): AdminCreds {
-  if (typeof window === "undefined") return { email: "admin@parvior.com", password: "parvior123" };
+  if (typeof window === "undefined") return { email: "admin@example.com", password: "parvior123" };
   try {
     const raw = localStorage.getItem(CREDS_KEY);
     if (raw) return JSON.parse(raw);
   } catch {}
-  const seed = { email: "admin@parvior.com", password: "parvior123" };
+  const seed = { email: "admin@example.com", password: "parvior123" };
   localStorage.setItem(CREDS_KEY, JSON.stringify(seed));
   return seed;
 }

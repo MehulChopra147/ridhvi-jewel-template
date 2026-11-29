@@ -47,7 +47,7 @@ function AdminLogin() {
           </div>
           {error && <p className="text-sm text-foreground">{error}</p>}
           <button type="submit" className="w-full bg-primary text-primary-foreground py-3.5 text-[11px] tracking-[0.3em] uppercase">Sign In</button>
-          <p className="text-[11px] text-muted-foreground text-center">Default: admin@parvior.com / PARVIOR123 — change from Admin → Settings.</p>
+          <p className="text-[11px] text-muted-foreground text-center">Default: admin@example.com / PARVIOR123 — change from Admin → Settings.</p>
           <Link to="/" className="block text-center text-xs text-accent">← Back to store</Link>
         </form>
       </section>
